@@ -1,0 +1,1355 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulacro Examen Unidad 3 (Preguntas 1 a 100)</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            margin: 0;
+            padding: 20px;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .header-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #004d40;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        h1 {
+            color: #004d40;
+            margin: 0;
+            font-size: 24px;
+        }
+        #cronometro {
+            background-color: #e0f2f1;
+            color: #004d40;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            font-size: 16px;
+            border: 1px solid #00796b;
+        }
+        .question {
+            margin-bottom: 20px;
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+            border-radius: 6px;
+        }
+        .question p {
+            font-weight: bold;
+        }
+        .options label {
+            display: block;
+            margin: 8px 0;
+            cursor: pointer;
+        }
+        .justificacion {
+            display: none;
+            margin-top: 10px;
+            padding: 10px;
+            background-color: #e0f2f1;
+            border-left: 4px solid #00796b;
+            font-size: 14px;
+            color: #004d40;
+        }
+        .btn-container {
+            text-align: center;
+            margin-top: 30px;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+        button {
+            background-color: #00796b;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        button:hover {
+            background-color: #004d40;
+        }
+        button.btn-reset {
+            background-color: #c62828;
+        }
+        button.btn-reset:hover {
+            background-color: #8e0000;
+        }
+        #resultado {
+            background-color: #e0f2f1;
+            border: 2px solid #00796b;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 30px;
+            text-align: center;
+            font-size: 18px;
+            color: #004d40;
+            display: none;
+        }
+        #resultado h3 {
+            margin-top: 0;
+            color: #004d40;
+        }
+        .stats-grid {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+        .stat-item span {
+            display: block;
+            font-size: 22px;
+            margin-top: 5px;
+        }
+        .stat-aciertos { color: #2e7d32; }
+        .stat-fallos { color: #c62828; }
+        .stat-blanco { color: #f57f17; }
+        
+        .correct {
+            border: 1px solid #2e7d32;
+            background-color: #e8f5e9;
+        }
+        .incorrect {
+            border: 1px solid #c62828;
+            background-color: #ffebee;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header-flex">
+        <h1>Simulacro Examen - Unidad 3</h1>
+        <div id="cronometro">⏱️ 00:00</div>
+    </div>
+    
+    <form id="quizForm">
+        <!-- BLOQUE 1 -->
+        <div class="question" data-answer="b" id="q1">
+            <p>1. Según el texto, ¿cuál es un ejemplo de documentación externa que el hotel necesita para uso interno?</p>
+            <div class="options">
+                <label><input type="radio" name="p1" value="a"> a) La factura del cliente.</label>
+                <label><input type="radio" name="p1" value="b"> b) El bono de agencia.</label>
+                <label><input type="radio" name="p1" value="c"> c) La tarjeta de crédito del huésped.</label>
+                <label><input type="radio" name="p1" value="d"> d) La comanda del restaurante.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El bono de agencia es expedido por un tercero pero sirve internamente al hotel para gestionar el cobro de la estancia.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q2">
+            <p>2. ¿Cómo se define el proceso de "Parametrización" en un software de gestión hotelera?</p>
+            <div class="options">
+                <label><input type="radio" name="p2" value="a"> a) Asignar los turnos de trabajo a las camareras de pisos según la ocupación.</label>
+                <label><input type="radio" name="p2" value="b"> b) Registrar en el sistema con los mismos códigos las habitaciones o tarifas que comparten las mismas características.</label>
+                <label><input type="radio" name="p2" value="c"> c) Enviar automáticamente los partes de entrada a la página web de la policía.</label>
+                <label><input type="radio" name="p2" value="d"> d) Exportar los datos contables a hojas de cálculo de Excel al cierre del día.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Parametrizar es configurar en el sistema códigos unificados para habitaciones o tarifas que comparten las mismas características.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q3">
+            <p>3. Si configuramos en el software el código "TW" para habitaciones con dos camas individuales, TV, aire acondicionado y teléfono, estamos realizando un proceso de:</p>
+            <div class="options">
+                <label><input type="radio" name="p3" value="a"> a) Prerregistro comercial.</label>
+                <label><input type="radio" name="p3" value="b"> b) Parametrización.</label>
+                <label><input type="radio" name="p3" value="c"> c) Cierre nocturno de mano corriente.</label>
+                <label><input type="radio" name="p3" value="d"> d) Auditoría del INE.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> La asignación del código TW a habitaciones de dos camas con equipamiento idéntico es un ejemplo directo de parametrización.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q4">
+            <p>4. ¿Qué se entiende por "Prerregistro" en el departamento de recepción?</p>
+            <div class="options">
+                <label><input type="radio" name="p4" value="a"> a) El cobro por adelantado de la tarifa de la primera noche a clientes walk-in.</label>
+                <label><input type="radio" name="p4" value="b"> b) Intentar rellenar anticipadamente todos los datos conocidos del cliente y la reserva para agilizar el check-in.</label>
+                <label><input type="radio" name="p4" value="c"> c) La cancelación de reservas que no han presentado bono de agencia a tiempo.</label>
+                <label><input type="radio" name="p4" value="d"> d) El envío telemático a la policía de los clientes con entrada prevista.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El prerregistro consiste en adelantar el rellenado de datos de la tarjeta de registro antes de la llegada del cliente.</div>
+        </div>
+
+        <div class="question" data-answer="c" id="q5">
+            <p>5. ¿En qué tipo de clientes es especialmente útil y rápido realizar un prerregistro completo antes de su llegada?</p>
+            <div class="options">
+                <label><input type="radio" name="p5" value="a"> a) En clientes walk-in.</label>
+                <label><input type="radio" name="p5" value="b"> b) En clientes de paso sin equipaje.</label>
+                <label><input type="radio" name="p5" value="c"> c) En clientes habituales y clientes VIP.</label>
+                <label><input type="radio" name="p5" value="d"> d) Exclusivamente en grupos de agencias internacionales.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> En clientes asiduos y VIPs se dispone de sus datos en la base de datos, agilizando enormemente el check-in mediante prerregistro.</div>
+        </div>
+
+        <div class="question" data-answer="c" id="q6">
+            <p>6. ¿Cuál es la primera actuación obligatoria que debe realizar un recepcionista ante un cliente individual con reserva previa al llegar al mostrador?</p>
+            <div class="options">
+                <label><input type="radio" name="p6" value="a"> a) Entregarle la llave de la habitación.</label>
+                <label><input type="radio" name="p6" value="b"> b) Cobrar la totalidad de la estancia en efectivo.</label>
+                <label><input type="radio" name="p6" value="c"> c) Solicitar un documento de identidad oficial (DNI, pasaporte o carnet de conducir).</label>
+                <label><input type="radio" name="p6" value="d"> d) Hacerle rellenar una encuesta de satisfacción del INE.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Lo primero que hace el recepcionista al identificarse la reserva es solicitar el documento de identidad oficial (DNI, pasaporte).</div>
+        </div>
+
+        <div class="question" data-answer="c" id="q7">
+            <p>7. ¿Cuál es el último paso en el procedimiento estándar de check-in de un cliente individual con reserva?</p>
+            <div class="options">
+                <label><input type="radio" name="p7" value="a"> a) Solicitar el número de tarjeta de crédito.</label>
+                <label><input type="radio" name="p7" value="b"> b) Reconfirmar las fechas de estancia.</label>
+                <label><input type="radio" name="p7" value="c"> c) Entregar las llaves e informar de los horarios de servicios del hotel.</label>
+                <label><input type="radio" name="p7" value="d"> d) Firmar el parte de averías de la habitación.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El paso final del procedimiento de entrada es la entrega de llaves y la explicación de los horarios y servicios del hotel.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q8">
+            <p>8. ¿Qué diferencia principal existe en el proceso de check-in de un cliente walk-in con respecto a un cliente con reserva previa?</p>
+            <div class="options">
+                <label><input type="radio" name="p8" value="a"> a) El cliente walk-in no está obligado a presentar DNI o pasaporte.</label>
+                <label><input type="radio" name="p8" value="b"> b) Lo primero que se debe hacer con el cliente walk-in es comprobar la disponibilidad del establecimiento.</label>
+                <label><input type="radio" name="p8" value="c"> c) El cliente walk-in realiza el registro directamente en el punto de auto check-in.</label>
+                <label><input type="radio" name="p8" value="d"> d) A los clientes walk-in no se les entrega tarjeta de registro.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Al no tener reserva previa, lo primero e imprescindible ante un walk-in es comprobar la disponibilidad de habitaciones y confirmar la tarifa.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q9">
+            <p>9. ¿Qué es la Rooming list dentro de la operativa de recepción de grupos?</p>
+            <div class="options">
+                <label><input type="radio" name="p9" value="a"> a) La factura consolidada remitida a la agencia de viajes tras el checkout.</label>
+                <label><input type="radio" name="p9" value="b"> b) Un listado de habitaciones enviado por la agencia/grupo con los nombres de las personas que ocuparán cada habitación.</label>
+                <label><input type="radio" name="p9" value="c"> c) El inventario de lencería y mobiliario enviado por la gobernanta.</label>
+                <label><input type="radio" name="p9" value="d"> d) El registro de llamadas telefónicas efectuadas por los miembros del grupo.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> La rooming list es el listado nominado enviando por la agencia o grupo que indica qué personas ocuparán cada habitación.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q10">
+            <p>10. ¿A quién se le entregan habitualmente las llaves e información del grupo a su llegada al hotel?</p>
+            <div class="options">
+                <label><input type="radio" name="p10" value="a"> a) A cada uno de los clientes de forma individual haciendo fila en recepción.</label>
+                <label><input type="radio" name="p10" value="b"> b) Al guía o responsable del grupo.</label>
+                <label><input type="radio" name="p10" value="c"> c) Al chófer del autobús únicamente.</label>
+                <label><input type="radio" name="p10" value="d"> d) Se dejan depositadas en la consigna de equipajes.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> En las entradas de grupos, el recepcionista realiza los trámites principales con el guía, a quien entrega el lote de llaves y la rooming list.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q11">
+            <p>11. ¿Qué término técnico se utiliza para la habitación comodín donde se cargan los gastos automáticos incluidos de un grupo para generar una única factura global?</p>
+            <div class="options">
+                <label><input type="radio" name="p11" value="a"> a) Habitación de cortesía.</label>
+                <label><input type="radio" name="p11" value="b"> b) Habitación ficticia.</label>
+                <label><input type="radio" name="p11" value="c"> c) Habitación fuera de servicio (OOO).</label>
+                <label><input type="radio" name="p11" value="d"> d) Habitación de reserva en depósito.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> La habitación ficticia es una cuenta contable en el software donde recaen los cargos automáticos del grupo para emitir una única factura.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q12">
+            <p>12. ¿Cuánto tiempo exige la normativa que debe conservarse en el hotel la Tarjeta de Registro firmada por el cliente?</p>
+            <div class="options">
+                <label><input type="radio" name="p12" value="a"> a) 6 meses.</label>
+                <label><input type="radio" name="p12" value="b"> b) 1 año.</label>
+                <label><input type="radio" name="p12" value="c"> c) 5 años.</label>
+                <label><input type="radio" name="p12" value="d"> d) 10 años.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El establecimiento hotelero tiene la obligación legal de conservar las tarjetas de registro firmadas durante 1 año.</div>
+        </div>
+
+        <div class="question" data-answer="a" id="q13">
+            <p>13. Desde el punto de vista jurídico, ¿cómo se considera la Tarjeta de Registro del hotel?</p>
+            <div class="options">
+                <label><input type="radio" name="p13" value="a"> a) Un contrato por adhesión.</label>
+                <label><input type="radio" name="p13" value="b"> b) Un título valor transmisible.</label>
+                <label><input type="radio" name="p13" value="c"> c) Una escritura pública de arrendamiento.</label>
+                <label><input type="radio" name="p13" value="d"> d) Un documento mercantil de crédito.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Se considera un contrato por adhesión porque una de las partes (el hotel) redacta las condiciones e información y el cliente se adhiere firmando.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q14">
+            <p>14. ¿Cuándo debe realizarse el envío de la Ficha de Policía o Parte de Entrada desde la recepción?</p>
+            <div class="options">
+                <label><input type="radio" name="p14" value="a"> a) Semanalmente cada lunes por la mañana.</label>
+                <label><input type="radio" name="p14" value="b"> b) Todas las noches con los datos de los clientes que entraron en el día.</label>
+                <label><input type="radio" name="p14" value="c"> c) Exclusivamente al finalizar el mes calendario.</label>
+                <label><input type="radio" name="p14" value="d"> d) Solo cuando la policía lo solicite de manera presencial.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El envío del parte de viajeros a la policía debe hacerse de forma obligatoria todas las noches con las entradas del día.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q15">
+            <p>15. ¿Qué dispositivo tecnológico utilizan muchos hoteles en recepción para capturar los datos del DNI sin cometer errores de mecanografía?</p>
+            <div class="options">
+                <label><input type="radio" name="p15" value="a"> a) Lector de bandas de tarjetas de crédito.</label>
+                <label><input type="radio" name="p15" value="b"> b) Lector de DNI.</label>
+                <label><input type="radio" name="p15" value="c"> c) Terminal TPV táctil.</label>
+                <label><input type="radio" name="p15" value="d"> d) Escáner de la centralita telefónica.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El lector de DNI automatiza la captura de datos del documento oficial reduciendo a cero los errores manuales de mecanografía.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q16">
+            <p>16. ¿Qué es el Rack de habitaciones?</p>
+            <div class="options">
+                <label><input type="radio" name="p16" value="a"> a) El mueble donde se guardan las maletas de la consigna.</label>
+                <label><input type="radio" name="p16" value="b"> b) El registro que muestra la situación y estado de cada una de las habitaciones del hotel en ese momento.</label>
+                <label><input type="radio" name="p16" value="c"> c) La base de datos fiscal de las agencias de viajes.</label>
+                <label><input type="radio" name="p16" value="d"> d) El archivo de hojas de reclamaciones oficiales.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El rack es el cuadro de control que muestra la situación y el estado en tiempo real de todas las habitaciones del hotel.</div>
+        </div>
+
+        <div class="question" data-answer="c" id="q17">
+            <p>17. En el ejemplo de código de colores del rack visto en el texto, ¿qué representa el color ROJO?</p>
+            <div class="options">
+                <label><input type="radio" name="p17" value="a"> a) Cliente alojado.</label>
+                <label><input type="radio" name="p17" value="b"> b) Habitación libre.</label>
+                <label><input type="radio" name="p17" value="c"> c) Habitación bloqueada.</label>
+                <label><input type="radio" name="p17" value="d"> d) Salida prevista para hoy.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> En la convención de colores del texto, el color rojo se asigna a las habitaciones bloqueadas.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q18">
+            <p>18. En el ejemplo de código de colores del rack visto en el texto, ¿qué representa el color AMARILLO?</p>
+            <div class="options">
+                <label><input type="radio" name="p18" value="a"> a) Habitación bloqueada.</label>
+                <label><input type="radio" name="p18" value="b"> b) Cliente alojado.</label>
+                <label><input type="radio" name="p18" value="c"> c) Salida.</label>
+                <label><input type="radio" name="p18" value="d"> d) Libre y sucia.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El color amarillo se utiliza en el ejemplo para identificar las habitaciones ocupadas por clientes alojados.</div>
+        </div>
+
+        <div class="question" data-answer="a" id="q19">
+            <p>19. ¿Qué ocurre automáticamente en el rack cuando se efectúa el check-in de una reserva en el software del hotel?</p>
+            <div class="options">
+                <label><input type="radio" name="p19" value="a"> a) La habitación pasa inmediatamente de reservada a ocupada.</label>
+                <label><input type="radio" name="p19" value="b"> b) La habitación cambia a estado fuera de servicio (OOO).</label>
+                <label><input type="radio" name="p19" value="c"> c) Se elimina del sistema hasta el día de la salida.</label>
+                <label><input type="radio" name="p19" value="d"> d) El color de la habitación cambia automáticamente a blanco.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Al procesar la entrada en el sistema, el estado de la habitación asignada pasa automáticamente de reservada a ocupada.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q20">
+            <p>20. ¿Qué refleja la "Mano corriente" de un hotel?</p>
+            <div class="options">
+                <label><input type="radio" name="p20" value="a"> a) El inventario de productos de minibar consumidos en el día.</label>
+                <label><input type="radio" name="p20" value="b"> b) Todas las cuentas abiertas y el saldo pendiente en cada cuenta de cliente.</label>
+                <label><input type="radio" name="p20" value="c"> c) El número de partes de averías resueltos por mantenimiento.</label>
+                <label><input type="radio" name="p20" value="d"> d) Las comisiones pagadas a las centrales de reservas.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> La mano corriente refleja el estado contable de todas las cuentas abiertas de los clientes alojados y su saldo pendiente.</div>
+        </div>
+
+        <!-- BLOQUE 2 -->
+        <div class="question" data-answer="b" id="q21">
+            <p>21. ¿Qué tipo de cajas de seguridad situadas en recepción requieren simultáneamente la llave en custodia del hotel y la del cliente para poder abrirse?</p>
+            <div class="options">
+                <label><input type="radio" name="p21" value="a"> a) Cajas de apertura biométrica.</label>
+                <label><input type="radio" name="p21" value="b"> b) Cajas de doble llave.</label>
+                <label><input type="radio" name="p21" value="c"> c) Cajas fuertes de código maestro.</label>
+                <label><input type="radio" name="p21" value="d"> d) Cajas de retención de divisas.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Las cajas de doble llave requieren la concurrencia de la llave maestra custodia de recepción y la llave propia en manos del cliente.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q22">
+            <p>22. ¿Qué es la "Consigna" de equipaje de un hotel?</p>
+            <div class="options">
+                <label><input type="radio" name="p22" value="a"> a) El espacio donde se depositan los partes de entrada firmados.</label>
+                <label><input type="radio" name="p22" value="b"> b) Una habitación o espacio donde el cliente puede dejar sus maletas antes del check-in o tras el checkout.</label>
+                <label><input type="radio" name="p22" value="c"> c) La oficina de contabilidad del back-office.</label>
+                <label><input type="radio" name="p22" value="d"> d) El almacén del economato para el restaurante.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> La consigna es el almacén custodiado por recepción para guardar el equipaje de los clientes antes de entrar o tras salir.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q23">
+            <p>23. Cuando un cliente solicita un cambio de habitación durante su estancia, ¿qué estado debe asignar la recepción a la habitación que el cliente acaba de dejar vacía?</p>
+            <div class="options">
+                <label><input type="radio" name="p23" value="a"> a) Libre y limpia (VAC).</label>
+                <label><input type="radio" name="p23" value="b"> b) Sucia (DTY).</label>
+                <label><input type="radio" name="p23" value="c"> c) Fuera de servicio (OOO).</label>
+                <label><input type="radio" name="p23" value="d"> d) Bloqueada comercial.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> La habitación que se abandona tras un cambio debe marcarse inmediatamente como sucia (DTY) para que pisos la repase.</div>
+        </div>
+
+        <div class="question" data-answer="c" id="q24">
+            <p>24. En un Listado de Habitaciones, ¿qué significa la abreviatura "OOO"?</p>
+            <div class="options">
+                <label><input type="radio" name="p24" value="a"> a) Vacancy (libre y limpia).</label>
+                <label><input type="radio" name="p24" value="b"> b) Dirty (sucia).</label>
+                <label><input type="radio" name="p24" value="c"> c) Out of order (fuera de servicio / bloqueada).</label>
+                <label><input type="radio" name="p24" value="d"> d) Occupied (ocupada).</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El código OOO abrevia out of order, es decir, habitación fuera de servicio o bloqueada por avería/mantenimiento.</div>
+        </div>
+
+        <div class="question" data-answer="a" id="q25">
+            <p>25. En un Listado de Habitaciones, ¿qué significa la abreviatura "VAC"?</p>
+            <div class="options">
+                <label><input type="radio" name="p25" value="a"> a) Habitación vacante, libre y limpia.</label>
+                <label><input type="radio" name="p25" value="b"> b) Habitación con avería en la calefacción.</label>
+                <label><input type="radio" name="p25" value="c"> c) Habitación ocupada por un cliente VIP.</label>
+                <label><input type="radio" name="p25" value="d"> d) Habitación pendiente de facturar.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> VAC proviene de vacancy e indica que la habitación se encuentra libre y limpia, lista para ser vendida.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q26">
+            <p>26. En un Listado de Habitaciones, ¿qué significa la abreviatura "DTY"?</p>
+            <div class="options">
+                <label><input type="radio" name="p26" value="a"> a) Habitación ocupada sin desayuno.</label>
+                <label><input type="radio" name="p26" value="b"> b) Habitación sucia, pendiente de limpiar.</label>
+                <label><input type="radio" name="p26" value="c"> c) Habitación en régimen de media pensión.</label>
+                <label><input type="radio" name="p26" value="d"> d) Habitación desbloqueada por recepción.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> DTY proviene de dirty y señala que la habitación está desocupada pero sucia, a la espera del servicio de limpieza.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q27">
+            <p>27. ¿A qué departamento se le comunica un "Parte de averías" emitido por la recepción?</p>
+            <div class="options">
+                <label><input type="radio" name="p27" value="a"> a) Al departamento de pisos / gobernanta únicamente.</label>
+                <label><input type="radio" name="p27" value="b"> b) Al departamento de mantenimiento.</label>
+                <label><input type="radio" name="p27" value="c"> c) A la policía nacional.</label>
+                <label><input type="radio" name="p27" value="d"> d) Al departamento de administración y contabilidad.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> La recepción confecciona el parte de averías para dar aviso al departamento de mantenimiento para su reparación.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q28">
+            <p>28. ¿Qué prioridad tienen los partes de averías detectados en habitaciones ocupadas por clientes?</p>
+            <div class="options">
+                <label><input type="radio" name="p28" value="a"> a) Prioridad baja, se reparan tras la salida del cliente.</label>
+                <label><input type="radio" name="p28" value="b"> b) Prioridad alta / prioritaria respecto a otras reparaciones.</label>
+                <label><input type="radio" name="p28" value="c"> c) Misma prioridad que la revisión del minibar.</label>
+                <label><input type="radio" name="p28" value="d"> d) Se reparan únicamente durante el cierre nocturno.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Las averías comunicadas por clientes en habitaciones ocupadas tienen máxima prioridad para mantener el confort del huésped.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q29">
+            <p>29. Si una avería en una habitación ocupada no puede ser reparada inmediatamente y supone un grave inconveniente para el cliente, ¿qué acción debe tomar recepción?</p>
+            <div class="options">
+                <label><input type="radio" name="p29" value="a"> a) Exigir al cliente que espere hasta el día siguiente.</label>
+                <label><input type="radio" name="p29" value="b"> b) Cambiar al cliente de habitación y dejar bloqueada la averiada.</label>
+                <label><input type="radio" name="p29" value="c"> c) Ofrecer un descuento en la televisión de pago sin cambiarlo de habitación.</label>
+                <label><input type="radio" name="p29" value="d"> d) Descontar el importe del desayuno únicamente.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Si la avería no tiene solución inmediata y afecta al cliente, se le cambia de habitación y la averiada se bloquea (OOO).</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q30">
+            <p>30. ¿Qué implica la operación de "Incrementar la estancia"?</p>
+            <div class="options">
+                <label><input type="radio" name="p30" value="a"> a) Aumentar el número de huéspedes autorizados dentro de la misma habitación.</label>
+                <label><input type="radio" name="p30" value="b"> b) Ampliar la fecha de salida de un cliente alojado tras comprobar disponibilidad y tarifa.</label>
+                <label><input type="radio" name="p30" value="c"> c) Cobrar un recargo por equipaje voluminoso en la consigna.</label>
+                <label><input type="radio" name="p30" value="d"> d) Cambiar la reserva a una categoría de habitación superior (upgrade).</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Incrementar estancia es la prolongación de la fecha de salida del cliente, sujeta a verificación previa de disponibilidad y tarifa.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q31">
+            <p>31. Según el texto, ¿cuál es la diferencia conceptual entre una queja y una reclamación?</p>
+            <div class="options">
+                <label><input type="radio" name="p31" value="a"> a) La queja es por escrito y la reclamación es siempre verbal.</label>
+                <label><input type="radio" name="p31" value="b"> b) La queja es algo informal donde se expresa descontento; la reclamación es formal (suele ser por escrito) y busca solución o compensación.</label>
+                <label><input type="radio" name="p31" value="c"> c) La queja se remite a la policía y la reclamación al INE.</label>
+                <label><input type="radio" name="p31" value="d"> d) No existe ninguna diferencia, ambas se tramitan mediante el parte de entrada.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> La queja es una expresión informal de malestar; la reclamación exige un trámite formal (hoja oficial) para obtener restitución.</div>
+        </div>
+
+        <div class="question" data-answer="c" id="q32">
+            <p>32. Durante la atención a una queja en el mostrador, el recepcionista NUNCA debe:</p>
+            <div class="options">
+                <label><input type="radio" name="p32" value="a"> a) Empatizar con el cliente.</label>
+                <label><input type="radio" name="p32" value="b"> b) Practicar la escucha activa.</label>
+                <label><input type="radio" name="p32" value="c"> c) Interrumpir al cliente o utilizar lenguaje negativo.</label>
+                <label><input type="radio" name="p32" value="d"> d) Pedir disculpas en nombre del establecimiento.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Bajo ningún concepto se debe cortar la palabra al cliente ni usar términos negativos durante la atención de sus protestas.</div>
+        </div>
+
+        <div class="question" data-answer="c" id="q33">
+            <p>33. ¿De cuántos ejemplares (original y copias) consta habitualmente el juego oficial de Hojas de Reclamaciones?</p>
+            <div class="options">
+                <label><input type="radio" name="p33" value="a"> a) Un original únicamente.</label>
+                <label><input type="radio" name="p33" value="b"> b) Un original y dos copias.</label>
+                <label><input type="radio" name="p33" value="c"> c) Un original y tres copias.</label>
+                <label><input type="radio" name="p33" value="d"> d) Cinco copias autocopiativas.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El juego reglamentario de la Hoja de Reclamaciones está compuesto por 1 original y 3 copias autocopiativas.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q34">
+            <p>34. En la tramitación de una Hoja de Reclamaciones, ¿con qué copias debe quedarse el cliente?</p>
+            <div class="options">
+                <label><input type="radio" name="p34" value="a"> a) Con el original únicamente.</label>
+                <label><input type="radio" name="p34" value="b"> b) Con el original y una copia (para remitir a la Administración competente).</label>
+                <label><input type="radio" name="p34" value="c"> c) Con las tres copias, dejando el original al hotel.</label>
+                <label><input type="radio" name="p34" value="d"> d) Ninguna, la recepción se queda con todo el expediente.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El reclamante se lleva el original y una copia (destinada a la administración turística/consumo), dejando una copia al hotel.</div>
+        </div>
+
+        <div class="question" data-answer="c" id="q35">
+            <p>35. ¿Puede un recepcionista o empleado del hotel negarse a entregar una Hoja de Reclamaciones a un cliente que la solicite?</p>
+            <div class="options">
+                <label><input type="radio" name="p35" value="a"> a) Sí, si considera que la reclamación no tiene fundamento.</label>
+                <label><input type="radio" name="p35" value="b"> b) Sí, si el director del hotel no está presente.</label>
+                <label><input type="radio" name="p35" value="c"> c) Nunca; ningún trabajador del hotel puede negarse a entregarla.</label>
+                <label><input type="radio" name="p35" value="d"> d) Sí, siempre que el cliente sea de nacionalidad extranjera.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> La entrega de las hojas de reclamaciones es obligatoria por ley y ningún empleado puede negarse a facilitarlas.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q36">
+            <p>36. ¿Qué es un "Cargo manual" en la cuenta del cliente?</p>
+            <div class="options">
+                <label><input type="radio" name="p36" value="a"> a) Aquel generado automáticamente por el programa durante el cierre nocturno.</label>
+                <label><input type="radio" name="p36" value="b"> b) El importe imputado por servicios no incluidos en la reserva (ej. minibar, parking) tras recibir la nota del departamento correspondiente.</label>
+                <label><input type="radio" name="p36" value="c"> c) El pago en efectivo de la factura al realizar el checkout.</label>
+                <label><input type="radio" name="p36" value="d"> d) La comisión cobrada por el Banco de España en el cambio de divisa.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El cargo manual es la anotación en cuenta de consumos extras no incluidos en la tarifa base, remitida por los departamentos.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q37">
+            <p>37. ¿Cómo se tramita habitualmente el cargo de minibar en un hotel que utiliza cargos manuales?</p>
+            <div class="options">
+                <label><input type="radio" name="p37" value="a"> a) El cliente debe anotar lo consumido en la tarjeta de registro al salir.</label>
+                <label><input type="radio" name="p37" value="b"> b) Pisos revisa el minibar, informa a la gobernanta y esta pasa la nota a recepción para que haga el cargo.</label>
+                <label><input type="radio" name="p37" value="c"> c) Se cobra automáticamente de la tarjeta de crédito al acceder a la habitación.</label>
+                <label><input type="radio" name="p37" value="d"> d) Se factura directamente en la cuenta de crédito de la agencia de viajes.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Las camareras revisan el minibar, trasladan el consumo a la gobernanta y esta remite la nota a recepción para su imputación.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q38">
+            <p>38. ¿Qué es un "Cargo automático"?</p>
+            <div class="options">
+                <label><input type="radio" name="p38" value="a"> a) Aquel que aplica el camarero mediante comandas manuscritas.</label>
+                <label><input type="radio" name="p38" value="b"> b) El cargo que el sistema realiza automáticamente al cerrar el día con los servicios incluidos en la reserva (ej. alojamiento y desayuno).</label>
+                <label><input type="radio" name="p38" value="c"> c) La devolución de dinero realizada por error de facturación.</label>
+                <label><input type="radio" name="p38" value="d"> d) La penalización aplicada a los clientes walk-in que no pagan en efectivo.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Los cargos automáticos los ejecuta el programa durante el cierre del día imputando los conceptos incluidos en la reserva contratada.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q39">
+            <p>39. ¿Qué significado tienen las siglas TPV en la gestión de restauración del hotel?</p>
+            <div class="options">
+                <label><input type="radio" name="p39" value="a"> a) Tarjeta de Pago Vinculado.</label>
+                <label><input type="radio" name="p39" value="b"> b) Terminal Punto de Venta.</label>
+                <label><input type="radio" name="p39" value="c"> c) Transferencia Privada de Viajeros.</label>
+                <label><input type="radio" name="p39" value="d"> d) Tasa Promedio de Ventas.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> TPV corresponde a las siglas de Terminal Punto de Venta, utilizado para cobros y comandanzo en restauración.</div>
+        </div>
+
+        <div class="question" data-answer="c" id="q40">
+            <p>40. ¿Cuál de las siguientes NO es una función gestionable desde un TPV de restaurante conectado al software del hotel?</p>
+            <div class="options">
+                <label><input type="radio" name="p40" value="a"> a) Gestión de stock de materias primas.</label>
+                <label><input type="radio" name="p40" value="b"> b) Envío automático de comandas a la pantalla de cocina.</label>
+                <label><input type="radio" name="p40" value="c"> c) Transmisión directa del parte de entrada a la policía.</label>
+                <label><input type="radio" name="p40" value="d"> d) Cargo de la consumición directamente al número de habitación del cliente.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Los partes policiales de entrada se gestionan desde el PMS de recepción, no desde el TPV del restaurante.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q41">
+            <p>41. En el servicio de cambio de moneda extranjera en hoteles españoles, ¿quién establece la cotización oficial de referencia?</p>
+            <div class="options">
+                <label><input type="radio" name="p41" value="a"> a) El Ministerio de Turismo.</label>
+                <label><input type="radio" name="p41" value="b"> b) El Banco de España.</label>
+                <label><input type="radio" name="p41" value="c"> c) La recepción del hotel.</label>
+                <label><input type="radio" name="p41" value="d"> d) El Instituto Nacional de Estadística (INE).</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El Banco de España fija el cambio de referencia oficial del euro respecto a divisas extranjeras.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q42">
+            <p>42. Respecto a los tipos de cambio y comisiones aplicables por los hoteles en el cambio de moneda, la normativa establece que:</p>
+            <div class="options">
+                <label><input type="radio" name="p42" value="a"> a) Son fijos y los determina el Ayuntamiento local.</label>
+                <label><input type="radio" name="p42" value="b"> b) Son libres, pero deben exhibirse obligatoriamente en un lugar visible.</label>
+                <label><input type="radio" name="p42" value="c"> c) Está prohibido cobrar cualquier tipo de comisión.</label>
+                <label><input type="radio" name="p42" value="d"> d) Se aplican únicamente a clientes de nacionalidad no comunitaria.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Los tipos y comisiones son de libre fijación por el establecimiento, pero la ley obliga a exponerlos en un cartel visible.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q43">
+            <p>43. Al realizar una operación de cambio de moneda a un cliente, recepción debe entregarle obligatoriamente:</p>
+            <div class="options">
+                <label><input type="radio" name="p43" value="a"> a) Una hoja de reclamaciones en blanco.</label>
+                <label><input type="radio" name="p43" value="b"> b) Un justificante con el importe recibido, tipo de cambio, comisión e importe entregado en euros.</label>
+                <label><input type="radio" name="p43" value="c"> c) El código de acceso a los canales de televisión de pago.</label>
+                <label><input type="radio" name="p43" value="d"> d) Un bono de servicio sellado por el Banco de España.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Es obligatorio entregar al cliente un comprobante de la transacción indicando importes, tipo aplicado y comisión cobrada.</div>
+        </div>
+
+        <!-- BLOQUE 3 -->
+        <div class="question" data-answer="b" id="q44">
+            <p>44. ¿Cuándo debe elaborarse la factura del cliente?</p>
+            <div class="options">
+                <label><input type="radio" name="p44" value="a"> a) Al realizar el prerregistro el día anterior a la llegada.</label>
+                <label><input type="radio" name="p44" value="b"> b) Antes de que el cliente se marche y se le dé salida (checkout) en el sistema.</label>
+                <label><input type="radio" name="p44" value="c"> c) Únicamente cuando la agencia de viajes lo solicite por correo.</label>
+                <label><input type="radio" name="p44" value="d"> d) Durante la auditoría anual del hotel.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> La emisión y liquidación de la factura debe realizarse de forma previa a formalizar la salida (checkout) del cliente.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q45">
+            <p>45. ¿Es posible emitir más de una factura para una misma habitación o un mismo cliente?</p>
+            <div class="options">
+                <label><input type="radio" name="p45" value="a"> a) No, la ley prohíbe emitir más de una factura por habitación.</label>
+                <label><input type="radio" name="p45" value="b"> b) Sí, por ejemplo cuando la empresa paga el alojamiento y el cliente paga sus gastos extras.</label>
+                <label><input type="radio" name="p45" value="c"> c) Solo si la estancia es superior a 30 días.</label>
+                <label><input type="radio" name="p45" value="d"> d) Solo en casos de clientes de grupos turísticos internacionales.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Se pueden desglosar los servicios en varias facturas de una misma habitación según las necesidades de cobro de los clientes o empresas.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q46">
+            <p>46. En el caso de dos clientes que comparten habitación y desean pagar cada uno su parte de los gastos, el sistema de gestión hotelera permite:</p>
+            <div class="options">
+                <label><input type="radio" name="p46" value="a"> a) Cancelar el check-in y registrarlos como walk-in.</label>
+                <label><input type="radio" name="p46" value="b"> b) Dividir los cargos en dos facturas independientes.</label>
+                <label><input type="radio" name="p46" value="c"> c) Emitir un único recibo sin desglose fiscal.</label>
+                <label><input type="radio" name="p46" value="d"> d) Facturar únicamente al cliente que firmó la tarjeta de registro.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Los programas informáticos de gestión permiten dividir los cargos acumulados en cuentas y facturas independientes.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q47">
+            <p>47. ¿Cómo se cierran habitualmente las facturas de los clientes individuales que pagan sus consumos directos al salir?</p>
+            <div class="options">
+                <label><input type="radio" name="p47" value="a"> a) En forma de pago crédito a 30 días.</label>
+                <label><input type="radio" name="p47" value="b"> b) En efectivo o tarjeta.</label>
+                <label><input type="radio" name="p47" value="c"> c) Mediante transferencia del Banco de España.</label>
+                <label><input type="radio" name="p47" value="d"> d) Con el bono de agencia de viajes.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Los clientes individuales sin crédito comercial liquidan sus facturas directamente al contado (efectivo) o tarjeta.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q48">
+            <p>48. Un cliente alojado mediante agencia de viajes entrega un bono de servicio de "Alojamiento y Desayuno". Si realiza consumos de minibar, ¿cómo se facturan estos extras?</p>
+            <div class="options">
+                <label><input type="radio" name="p48" value="a"> a) Se cargan en la factura de la agencia de viajes y se cierran a crédito.</label>
+                <label><input type="radio" name="p48" value="b"> b) Se facturan directamente al cliente y se cierran en efectivo o tarjeta al checkout.</label>
+                <label><input type="radio" name="p48" value="c"> c) Se descuentan del depósito de la habitación ficticia.</label>
+                <label><input type="radio" name="p48" value="d"> d) No se pueden cobrar por estar prohibido en el acuerdo comercial.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Los consumos no amparados por el bono de agencia son de cuenta directa del cliente y se cobran al salir en efectivo o tarjeta.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q49">
+            <p>49. ¿Cómo se emite y cierra la factura correspondiente a los servicios contratados y amparados por un bono de agencia?</p>
+            <div class="options">
+                <label><input type="radio" name="p49" value="a"> a) A nombre del cliente individual y cerrada en efectivo.</label>
+                <label><input type="radio" name="p49" value="b"> b) A nombre de la agencia de viajes y cerrada a crédito.</label>
+                <label><input type="radio" name="p49" value="c"> c) A nombre de la policía nacional y cerrada mediante transferencia.</label>
+                <label><input type="radio" name="p49" value="d"> d) A nombre de la gobernanta y cerrada al cierre nocturno.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> La factura de los servicios incluidos en el bono de agencia se emite a nombre de la agencia emisora y se liquida a crédito.</div>
+        </div>
+
+        <div class="question" data-answer="a" id="q50">
+            <p>50. En la facturación a empresas con acuerdo firmado con el hotel, los gastos autorizados de sus empleados alojados se facturan:</p>
+            <div class="options">
+                <label><input type="radio" name="p50" value="a"> a) A nombre de la empresa y con cierre a crédito.</label>
+                <label><input type="radio" name="p50" value="b"> b) Al empleado directo mediante pago en efectivo.</label>
+                <label><input type="radio" name="p50" value="c"> c) A la central de reservas mediante cargos manuales.</label>
+                <label><input type="radio" name="p50" value="d"> d) Al INE como gasto deducible.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> La factura por servicios autorizados a empleados de empresa se emite con los datos fiscales de esta y queda pendiente a crédito.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q51">
+            <p>51. ¿Quién emite el documento denominado "Bono de servicio" o "Bono de agencia"?</p>
+            <div class="options">
+                <label><input type="radio" name="p51" value="a"> a) El departamento de recepción al recibir el depósito.</label>
+                <label><input type="radio" name="p51" value="b"> b) La agencia de viajes que efectúa y cobra la reserva al cliente.</label>
+                <label><input type="radio" name="p51" value="c"> c) El Instituto Nacional de Estadística.</label>
+                <label><input type="radio" name="p51" value="d"> d) El servicio de inspección de consumo.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El bono de agencia lo expide la agencia de viajes emisora como comprobante de los servicios reservados y abonados por el viajero.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q52">
+            <p>52. ¿Qué demuestra el Bono de Servicio entregado por el cliente en recepción?</p>
+            <div class="options">
+                <label><input type="radio" name="p52" value="a"> a) Que el cliente no tiene antecedentes policiales.</label>
+                <label><input type="radio" name="p52" value="b"> b) Que el cliente ha reservado y pagado previamente en la agencia los servicios indicados en él.</label>
+                <label><input type="radio" name="p52" value="c"> c) Que el cliente tiene derecho a una gratuidad por grupo.</label>
+                <label><input type="radio" name="p52" value="d"> d) Que la habitación se encuentra en estado libre y limpia (VAC).</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Es el documento acreditativo de que los servicios turísticos indicados han sido pagados previamente en la agencia.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q53">
+            <p>53. Inmediatamente después de dar salida (checkout) a un cliente en el PMS, ¿en qué estado queda la habitación en el rack?</p>
+            <div class="options">
+                <label><input type="radio" name="p53" value="a"> a) Libre y limpia (VAC).</label>
+                <label><input type="radio" name="p53" value="b"> b) Libre pero sucia (DTY).</label>
+                <label><input type="radio" name="p53" value="c"> c) Bloqueada (OOO).</label>
+                <label><input type="radio" name="p53" value="d"> d) Reservada.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Al procesar la salida, el software libera la habitación pero asigna el estado de sucia (DTY) hasta su limpieza.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q54">
+            <p>54. ¿Cuándo se puede volver a asignar y entregar la habitación a un nuevo cliente que llega al hotel?</p>
+            <div class="options">
+                <label><input type="radio" name="p54" value="a"> a) Inmediatamente tras pulsar el botón de checkout.</label>
+                <label><input type="radio" name="p54" value="b"> b) Una vez que el departamento de pisos confirma a recepción que la habitación está limpia.</label>
+                <label><input type="radio" name="p54" value="c"> c) Al realizar el cierre nocturno de la mano corriente.</label>
+                <label><input type="radio" name="p54" value="d"> d) Cuando se envía la ficha de policía a la comisaría.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Una habitación desocupada no puede volver a alquilarse hasta que pisos notifique que ha sido limpiada e inspeccionada.</div>
+        </div>
+
+        <!-- BLOQUE 4 -->
+        <div class="question" data-answer="b" id="q55">
+            <p>55. ¿Qué representa gráficamente el "Planning de reservas"?</p>
+            <div class="options">
+                <label><input type="radio" name="p55" value="a"> a) La lista de precios del minibar por plantas.</label>
+                <label><input type="radio" name="p55" value="b"> b) La previsión de ocupación de las habitaciones para un periodo determinado (semana, mes...).</label>
+                <label><input type="radio" name="p55" value="c"> c) El organigrama del personal de mantenimiento y pisos.</label>
+                <label><input type="radio" name="p55" value="d"> d) El libro oficial de facturas impagadas a crédito.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El planning refleja la representación gráfica de la ocupación proyectada de habitaciones a lo largo del tiempo.</div>
+        </div>
+
+        <div class="question" data-answer="c" id="q56">
+            <p>56. ¿Cuál de las siguientes operaciones NO se puede gestionar o consultar directamente desde el planning de reservas?</p>
+            <div class="options">
+                <label><input type="radio" name="p56" value="a"> a) Comprobar la disponibilidad para ampliar la estancia de un cliente.</label>
+                <label><input type="radio" name="p56" value="b"> b) Asignar o cambiar habitaciones.</label>
+                <label><input type="radio" name="p56" value="c"> c) Enviar la señal de televisión de pago a las habitaciones.</label>
+                <label><input type="radio" name="p56" value="d"> d) Visualizar las habitaciones libres, ocupadas y reservadas.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> La gestión de contenidos de televisión de pago se realiza mediante los sistemas integrados de TV o domótica, no desde el planning.</div>
+        </div>
+
+        <div class="question" data-answer="a" id="q57">
+            <p>57. ¿Qué herramienta gráfica del software hotelero es la representación directa del rack y permite ver si una habitación está limpia, sucia o fuera de servicio?</p>
+            <div class="options">
+                <label><input type="radio" name="p57" value="a"> a) El control de habitaciones.</label>
+                <label><input type="radio" name="p57" value="b"> b) El cárdex de intermediarios.</label>
+                <label><input type="radio" name="p57" value="c"> c) El archivo de la LOPD.</label>
+                <label><input type="radio" name="p57" value="d"> d) La comandera del TPV.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El control de habitaciones es la traslación gráfica del rack que permite comprobar visualmente el estado de cada habitación.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q58">
+            <p>58. ¿Para qué resulta especialmente útil a la dirección la "Previsión de ocupación"?</p>
+            <div class="options">
+                <label><input type="radio" name="p58" value="a"> a) Para solicitar las auditorías obligatorias del Banco de España.</label>
+                <label><input type="radio" name="p58" value="b"> b) Para planificar los turnos de trabajo del personal y la compra de suministros/economato.</label>
+                <label><input type="radio" name="p58" value="c"> c) Para calcular el tipo de cambio de moneda extranjera.</label>
+                <label><input type="radio" name="p58" value="d"> d) Para enviar publicidad masiva por correo postal.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Conocer la ocupación prevista permite adaptar la plantilla de personal y realizar los pedidos de compra del hotel.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q59">
+            <p>59. ¿Qué informe muestra el listado de cargos facturados por cada departamento del hotel (restaurante, bar, lavandería) al finalizar la jornada?</p>
+            <div class="options">
+                <label><input type="radio" name="p59" value="a"> a) Rooming list.</label>
+                <label><input type="radio" name="p59" value="b"> b) Listado de producción por departamentos.</label>
+                <label><input type="radio" name="p59" value="c"> c) Ficha de policía consolidada.</label>
+                <label><input type="radio" name="p59" value="d"> d) Parte de averías departamental.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Este listado desglosa las ventas diarias generadas por cada punto de producción (bar, restaurante, teléfono, alojamiento).</div>
+        </div>
+
+        <div class="question" data-answer="a" id="q60">
+            <p>60. ¿Cuál de las siguientes funciones corresponde al "Libro de Recepción"?</p>
+            <div class="options">
+                <label><input type="radio" name="p60" value="a"> a) Registrar las llegadas y salidas previstas en el día y calcular la producción diaria.</label>
+                <label><input type="radio" name="p60" value="b"> b) Almacenar las llaves magnéticas que han sido desconfiguradas.</label>
+                <label><input type="radio" name="p60" value="c"> c) Controlar la temperatura del aire acondicionado mediante inmótica.</label>
+                <label><input type="radio" name="p60" value="d"> d) Registrar las quejas informales recibidas en el restaurante.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El Libro de Recepción registra los movimientos diarios de clientes, permitiendo cuadrar los saldos y conocer la producción.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q61">
+            <p>61. ¿Cuál es la fórmula para calcular la producción del día según el texto?</p>
+            <div class="options">
+                <label><input type="radio" name="p61" value="a"> a) Producción = Saldo del día anterior × Número de clientes.</label>
+                <label><input type="radio" name="p61" value="b"> b) Producción = Saldo del día anterior + Saldo entradas del día - Saldo salidas del día.</label>
+                <label><input type="radio" name="p61" value="c"> c) Producción = Total facturas a crédito / Habitaciones fuera de servicio.</label>
+                <label><input type="radio" name="p61" value="d"> d) Producción = Saldo salidas + IVA de restauración.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> La fórmula exacta dada es: Saldo día anterior + saldo entradas del día - saldo salidas del día = Saldo actual (producción).</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q62">
+            <p>62. Al finalizar la jornada, el número de habitaciones ocupadas del rack debe coincidir exactamente con:</p>
+            <div class="options">
+                <label><input type="radio" name="p62" value="a"> a) El número de partes de averías pendientes.</label>
+                <label><input type="radio" name="p62" value="b"> b) Las habitaciones ocupadas reflejadas en el Libro de Recepción.</label>
+                <label><input type="radio" name="p62" value="c"> c) El total de bonos de agencia depositados en la consigna.</label>
+                <label><input type="radio" name="p62" value="d"> d) El número de terminales TPV instalados en el bar.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El número de habitaciones en estado ocupado en el rack debe cuadrar exactamente con el registro del Libro de Recepción.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q63">
+            <p>63. ¿Qué significan las siglas INE en la administración pública española?</p>
+            <div class="options">
+                <label><input type="radio" name="p63" value="a"> a) Instituto Nacional de Empleo.</label>
+                <label><input type="radio" name="p63" value="b"> b) Instituto Nacional de Estadística.</label>
+                <label><input type="radio" name="p63" value="c"> c) Inspección Nacional de Edificaciones.</label>
+                <label><input type="radio" name="p63" value="d"> d) Impuesto Nacional de Empresas.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> INE corresponde al Instituto Nacional de Estadística.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q64">
+            <p>64. Respecto a los establecimientos hoteleros seleccionados por el INE para realizar la Encuesta de Ocupación Hotelera, el envío de datos es:</p>
+            <div class="options">
+                <label><input type="radio" name="p64" value="a"> a) Voluntario y remunerado por el Estado.</label>
+                <label><input type="radio" name="p64" value="b"> b) Mensual y obligatorio (sujeto a sanciones en caso de negativa).</label>
+                <label><input type="radio" name="p64" value="c"> c) Semestral y anónimo.</label>
+                <label><input type="radio" name="p64" value="d"> d) Exclusivo para hoteles de cadenas internacionales.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> La colaboración con las encuestas del INE es de obligado cumplimiento por ley para los hoteles seleccionados.</div>
+        </div>
+
+        <div class="question" data-answer="c" id="q65">
+            <p>65. ¿Cuál de los siguientes datos NO es solicitado habitualmente por las encuestas del INE?</p>
+            <div class="options">
+                <label><input type="radio" name="p65" value="a"> a) Número de plazas y camas ofrecidas.</label>
+                <label><input type="radio" name="p65" value="b"> b) Porcentaje de ocupación diaria y estancia media.</label>
+                <label><input type="radio" name="p65" value="c"> c) Desglose de los consumos del minibar de cada cliente.</label>
+                <label><input type="radio" name="p65" value="d"> d) Clientes alojados por nacionalidad y comunidades autónomas.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El INE recoge datos macro y cuantitativos de ocupación y procedencia, no el detalle individual de consumos de minibar.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q66">
+            <p>66. Para evitar la pérdida de las bases de datos del hotel, ¿qué medida de seguridad técnica se realiza informáticamente todas las noches?</p>
+            <div class="options">
+                <label><input type="radio" name="p66" value="a"> a) La impresión en papel de la rooming list.</label>
+                <label><input type="radio" name="p66" value="b"> b) Una copia de seguridad.</label>
+                <label><input type="radio" name="p66" value="c"> c) La desconfiguración del TPV.</label>
+                <label><input type="radio" name="p66" value="d"> d) El borrado completo del cárdex de clientes.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Las copias de seguridad nocturnas garantizan la conservación de las bases de datos frente a fallos informáticos.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q67">
+            <p>67. ¿Qué información se registra en el "Cárdex de clientes"?</p>
+            <div class="options">
+                <label><input type="radio" name="p67" value="a"> a) Los datos fiscales de las agencias y los porcentajes de comisión.</label>
+                <label><input type="radio" name="p67" value="b"> b) Los datos personales, profesionales, historial de estancias y gustos/preferencias del cliente.</label>
+                <label><input type="radio" name="p67" value="c"> c) La lista de averías reparadas por el departamento de mantenimiento.</label>
+                <label><input type="radio" name="p67" value="d"> d) Las cotizaciones oficiales enviadas por el Banco de España.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El cárdex de clientes condensa la ficha histórica, preferencias, datos personales y estancias de los huéspedes.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q68">
+            <p>68. ¿Qué información se registra en el "Cárdex de intermediarios"?</p>
+            <div class="options">
+                <label><input type="radio" name="p68" value="a"> a) Las preferencias de habitación de los clientes VIP.</label>
+                <label><input type="radio" name="p68" value="b"> b) Datos de agencias de viajes y empresas, incluyendo datos fiscales, comisiones y condiciones de pago.</label>
+                <label><input type="radio" name="p68" value="c"> c) Las contraseñas de acceso a la centralita telefónica.</label>
+                <label><input type="radio" name="p68" value="d"> d) El registro de equipajes depositados en consigna.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El cárdex de intermediarios reúne los datos de empresas y agencias (NIF, condiciones de crédito, comisiones).</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q69">
+            <p>69. Según la Ley Orgánica 15/1999 de Protección de Datos (LOPD) citada en el texto, ¿qué debe hacer la empresa antes de crear un fichero con datos personales?</p>
+            <div class="options">
+                <label><input type="radio" name="p69" value="a"> a) Solicitar permiso escrito al Ayuntamiento.</label>
+                <label><input type="radio" name="p69" value="b"> b) Comunicarlo previamente a la Agencia de Protección de Datos detallando responsable, finalidad y ubicación.</label>
+                <label><input type="radio" name="p69" value="c"> c) Publicar los datos en el Boletín Oficial del Estado.</label>
+                <label><input type="radio" name="p69" value="d"> d) Pagar una tasa al Banco de España.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> La LOPD obliga a notificar de forma previa la creación de ficheros con datos personales a la AEPD.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q70">
+            <p>70. ¿Qué derechos deben ser comunicados al cliente respecto a su inclusión en la base de datos del hotel según la LOPD?</p>
+            <div class="options">
+                <label><input type="radio" name="p70" value="a"> a) El derecho a recibir desayunos gratuitos.</label>
+                <label><input type="radio" name="p70" value="b"> b) La posibilidad de acceder a la base de datos para rectificar o cancelar sus datos.</label>
+                <label><input type="radio" name="p70" value="c"> c) El derecho a cambiar de habitación sin coste.</label>
+                <label><input type="radio" name="p70" value="d"> d) El derecho a exigir un cupo reservado a la agencia.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El titular de los datos tiene derecho legal a ser informado sobre cómo acceder, rectificar o cancelar sus datos personales (ARCO).</div>
+        </div>
+
+        <!-- BLOQUE 5 -->
+        <div class="question" data-answer="b" id="q71">
+            <p>71. ¿Qué paquete de programas informáticos de oficina (procesador de textos, hoja de cálculo) se integra habitualmente con los programas de gestión hotelera?</p>
+            <div class="options">
+                <label><input type="radio" name="p71" value="a"> a) Paquete Inmótico.</label>
+                <label><input type="radio" name="p71" value="b"> b) Paquete Office (Word, Excel, PowerPoint).</label>
+                <label><input type="radio" name="p71" value="c"> c) Sistema GDS global.</label>
+                <label><input type="radio" name="p71" value="d"> d) Software de la Policía Nacional.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Los paquetes de ofimática general utilizados en gestión son las suites de Office (Word, Excel).</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q72">
+            <p>72. ¿Para qué resulta de gran utilidad exportar los datos del PMS a una hoja de cálculo como Excel?</p>
+            <div class="options">
+                <label><input type="radio" name="p72" value="a"> a) Para configurar el cierre magnético de las puertas.</label>
+                <label><input type="radio" name="p72" value="b"> b) Para elaborar informes estadísticos, análisis de datos y gráficos comparativos.</label>
+                <label><input type="radio" name="p72" value="c"> c) Para enviar la comanda de bebidas a cocina.</label>
+                <label><input type="radio" name="p72" value="d"> d) Para activar el servicio despertador.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> La exportación a hojas de cálculo permite manipular datos para elaborar tablas dinámicas, estadísticas e informes.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q73">
+            <p>73. ¿Qué es el Mailing en la gestión comercial del hotel?</p>
+            <div class="options">
+                <label><input type="radio" name="p73" value="a"> a) El proceso de envío de cartas físicas por correo postal certificado.</label>
+                <label><input type="radio" name="p73" value="b"> b) Una aplicación para enviar correos electrónicos masivos pero personalizados a una selección de clientes del cárdex.</label>
+                <label><input type="radio" name="p73" value="c"> c) La recepción de fax emitidos por las centrales de reservas.</label>
+                <label><input type="radio" name="p73" value="d"> d) El registro de entradas de equipaje en la consigna.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El mailing es el envío directo de correos electrónicos comerciales masivos y personalizados a clientes de la base de datos.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q74">
+            <p>74. Dentro de la comunicación telefónica local del hotel, ¿qué función cumple el proceso de "Tarificación"?</p>
+            <div class="options">
+                <label><input type="radio" name="p74" value="a"> a) Bloquear las llamadas entre habitaciones.</label>
+                <label><input type="radio" name="p74" value="b"> b) Cargar automáticamente en la cuenta del cliente el importe de las llamadas realizadas desde su habitación.</label>
+                <label><input type="radio" name="p74" value="c"> c) Cambiar el estado de la habitación a limpia (VAC).</label>
+                <label><input type="radio" name="p74" value="d"> d) Conectar la centralita con el TPV del restaurante.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> La tarificación calcula e imputa en la cuenta de la habitación el coste de las llamadas telefónicas realizadas.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q75">
+            <p>75. ¿En qué momento se realiza el "Bloqueo de extensiones" telefónicas para evitar llamadas no autorizadas al exterior?</p>
+            <div class="options">
+                <label><input type="radio" name="p75" value="a"> a) Durante la auditoría del INE.</label>
+                <label><input type="radio" name="p75" value="b"> b) En el momento de realizar el checkout del cliente.</label>
+                <label><input type="radio" name="p75" value="c"> c) Cuando la camarera de pisos entra a limpiar.</label>
+                <label><input type="radio" name="p75" value="d"> d) Al recibir el bono de agencia por correo.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Al tramitar el checkout, la centralita bloquea las llamadas salientes al exterior de esa habitación para evitar gastos no autorizados.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q76">
+            <p>76. ¿Cómo permite la función Roomstatus cambiar el estado de una habitación de sucia a limpia desde la propia habitación?</p>
+            <div class="options">
+                <label><input type="radio" name="p76" value="a"> a) Encendiendo y apagando la televisión tres veces.</label>
+                <label><input type="radio" name="p76" value="b"> b) Marcando un código específico desde el teléfono de la habitación.</label>
+                <label><input type="radio" name="p76" value="c"> c) Depositando la llave magnética en la caja de doble llave.</label>
+                <label><input type="radio" name="p76" value="d"> d) Presionando el botón de alarma del cuadro eléctrico.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Marcando un código numérico en el teléfono, la camarera de pisos envía una señal al PMS que cambia el estado a limpia (VAC).</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q77">
+            <p>77. ¿Qué función permite al cliente consultar el estado de su cuenta de gastos o ver mensajes de bienvenida en la habitación?</p>
+            <div class="options">
+                <label><input type="radio" name="p77" value="a"> a) El terminal TPV de lavandería.</label>
+                <label><input type="radio" name="p77" value="b"> b) Los sistemas informáticos de televisión integrados.</label>
+                <label><input type="radio" name="p77" value="c"> c) El lector de DNI de recepción.</label>
+                <label><input type="radio" name="p77" value="d"> d) El punto de auto check-in.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Los sistemas interactivos de televisión permiten la comunicación bidireccional, consulta de folletos, mensajes y estado de cuenta.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q78">
+            <p>78. ¿Qué es un "Punto de auto check-in"?</p>
+            <div class="options">
+                <label><input type="radio" name="p78" value="a"> a) Un mostrador atendido por dos recepcionistas VIP.</label>
+                <label><input type="radio" name="p78" value="b"> b) Un kiosco automatizado situado en recepción que permite al cliente registrarse y obtener la llave sin atención presencial.</label>
+                <label><input type="radio" name="p78" value="c"> c) Una aplicación exclusiva para chóferes de autobuses de grupo.</label>
+                <label><input type="radio" name="p78" value="d"> d) El programa utilizado por la policía para verificar pasaportes.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El auto check-in es un terminal o kiosco interactivo para que el cliente realice su propio registro y obtenga la llave.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q79">
+            <p>79. ¿Cuál es la principal ventaja operativa de instalar puntos de auto check-in o puntos de información automatizados?</p>
+            <div class="options">
+                <label><input type="radio" name="p79" value="a"> a) Permite eliminar la obligación de enviar la ficha de policía.</label>
+                <label><input type="radio" name="p79" value="b"> b) Agiliza el proceso de registro ofreciendo un servicio más rápido y reduciendo esperas.</label>
+                <label><input type="radio" name="p79" value="c"> c) Evita tener que realizar copias de seguridad de la mano corriente.</label>
+                <label><input type="radio" name="p79" value="d"> d) Garantiza el cobro automático de todas las comisiones de agencias.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Permite descongestionar la recepción en horas punta ofreciendo un trámite rápido de registro.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q80">
+            <p>80. ¿Cuál es el principal inconveniente que señalan algunos clientes o establecimientos de calidad respecto a los puntos de auto check-in?</p>
+            <div class="options">
+                <label><input type="radio" name="p80" value="a"> a) Que aumentan el consumo eléctrico en un 40%.</label>
+                <label><input type="radio" name="p80" value="b"> b) Que es un sistema impersonal que elimina el trato y servicio personalizado.</label>
+                <label><input type="radio" name="p80" value="c"> c) Que no permiten la emisión de facturas oficiales a crédito.</label>
+                <label><input type="radio" name="p80" value="d"> d) Que requieren la firma presencial del inspector del INE.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Se le achaca ser un procedimiento frío e impersonal que elimina la calidez de la bienvenida directa del recepcionista.</div>
+        </div>
+
+        <div class="question" data-answer="a" id="q81">
+            <p>81. ¿Qué significado corresponden a las siglas CRS en la distribución hotelera?</p>
+            <div class="options">
+                <label><input type="radio" name="p81" value="a"> a) Central Reservation System (Central de Reservas).</label>
+                <label><input type="radio" name="p81" value="b"> b) Customer Record Status (Estado de Registro de Cliente).</label>
+                <label><input type="radio" name="p81" value="c"> c) Control Room Service (Control de Servicio de Habitaciones).</label>
+                <label><input type="radio" name="p81" value="d"> d) Credit Receipt System (Sistema de Recibos a Crédito).</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> CRS responde a Central Reservation System (Central de Reservas).</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q82">
+            <p>82. ¿Qué son los GDS (Global Distribution Systems)?</p>
+            <div class="options">
+                <label><input type="radio" name="p82" value="a"> a) Programas de diseño gráfico para hacer folletos publicitarios.</label>
+                <label><input type="radio" name="p82" value="b"> b) Sistemas informáticos que engloban a múltiples CRS conectando a proveedores turísticos con agencias de viajes.</label>
+                <label><input type="radio" name="p82" value="c"> c) Motores de búsqueda de averías para el departamento de mantenimiento.</label>
+                <label><input type="radio" name="p82" value="d"> d) Servidores privados para el almacenamiento exclusivo de fichas de policía.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Los GDS (Global Distribution Systems) son megasistemas informáticos que conectan a múltiples CRS y agencias de viajes a nivel mundial.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q83">
+            <p>83. ¿Para qué sector profesional se crearon originalmente los sistemas GDS antes de extenderse a hoteles y alquiler de coches?</p>
+            <div class="options">
+                <label><input type="radio" name="p83" value="a"> a) Para el sector ferroviario.</label>
+                <label><input type="radio" name="p83" value="b"> b) Para la reserva de billetes aéreos.</label>
+                <label><input type="radio" name="p83" value="c"> c) Para el cambio de divisa en puertos marítimos.</label>
+                <label><input type="radio" name="p83" value="d"> d) Para la auditoría de hojas de reclamaciones.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Los GDS nacieron originalmente impulsados por las compañías aéreas para la gestión de billetes de avión.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q84">
+            <p>84. En la negociación de acuerdos entre hoteles y agencias/CRS, ¿qué es un "Cupo"?</p>
+            <div class="options">
+                <label><input type="radio" name="p84" value="a"> a) El límite máximo de dinero en efectivo para operaciones de cambio de moneda.</label>
+                <label><input type="radio" name="p84" value="b"> b) Un bloque de habitaciones reservadas a la agencia/central hasta una fecha determinada.</label>
+                <label><input type="radio" name="p84" value="c"> c) El porcentaje de comisiones cargado en la factura de la empresa.</label>
+                <label><input type="radio" name="p84" value="d"> d) El número de camareras de pisos asignadas por planta.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El cupo es un paquete de habitaciones bloqueadas y garantizadas a un intermediario para su comercialización.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q85">
+            <p>85. ¿Cómo se define el término "Release"?</p>
+            <div class="options">
+                <label><input type="radio" name="p85" value="a"> a) La comisión cobrada por el TPV al pagar con tarjeta extranjera.</label>
+                <label><input type="radio" name="p85" value="b"> b) La fecha límite hasta la cual la agencia/CRS puede disponer de las habitaciones de cupo acordadas.</label>
+                <label><input type="radio" name="p85" value="c"> c) El momento en que la habitación pasa de sucia a limpia.</label>
+                <label><input type="radio" name="p85" value="d"> d) La hora máxima de salida del cliente (checkout).</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El release marca la fecha límite de antelación para que la agencia venda las habitaciones del cupo antes de devolverlas al hotel.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q86">
+            <p>86. ¿Qué ocurre con las habitaciones de un cupo que no han sido vendidas por la agencia una vez alcanzada la fecha de release?</p>
+            <div class="options">
+                <label><input type="radio" name="p86" value="a"> a) La agencia debe pagarlas obligatoriamente al hotel.</label>
+                <label><input type="radio" name="p86" value="b"> b) El hotel recupera la disponibilidad de esas habitaciones para la venta directa.</label>
+                <label><input type="radio" name="p86" value="c"> c) Pasan automáticamente al estado fuera de servicio (OOO).</label>
+                <label><input type="radio" name="p86" value="d"> d) Se notifican al INE como pérdidas operativas.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Al rebasar la fecha de release, el hotel libera el cupo no vendido y vuelve a poner las habitaciones a la venta directa.</div>
+        </div>
+
+        <div class="question" data-answer="a" id="q87">
+            <p>87. Si el programa de gestión del hotel (PMS) está integrado informáticamente con la central de reservas (CRS), ¿qué sucede cuando un cliente reserva por internet?</p>
+            <div class="options">
+                <label><input type="radio" name="p87" value="a"> a) La reserva entra automáticamente en el sistema modificando el rack y los listados sin intervención manual.</label>
+                <label><input type="radio" name="p87" value="b"> b) La central de reservas envía un fax que el recepcionista debe picar a mano.</label>
+                <label><input type="radio" name="p87" value="c"> c) El cliente debe llamar por teléfono a recepción para confirmar el número de habitación.</label>
+                <label><input type="radio" name="p87" value="d"> d) Se emite una hoja de reclamaciones preventiva.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> La integración PMS-CRS vuelca la reserva directamente en la base de datos del hotel actualizando el rack de forma automática.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q88">
+            <p>88. ¿Cómo se define la "Inmótica"?</p>
+            <div class="options">
+                <label><input type="radio" name="p88" value="a"> a) La automatización de la venta de entradas en la web del hotel.</label>
+                <label><input type="radio" name="p88" value="b"> b) La domótica adaptada al control electrónico y gestión automatizada de instalaciones en grandes edificios (hoteles, oficinas).</label>
+                <label><input type="radio" name="p88" value="c"> c) El conjunto de leyes que regulan la protección de datos personales.</label>
+                <label><input type="radio" name="p88" value="d"> d) El sistema informático para gestionar la facturación a crédito de agencias.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> La inmótica es la domótica aplicada al control automatizado e integral de edificios de uso terciario u hoteleros.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q89">
+            <p>89. ¿Cuál es uno de los principales beneficios económicos de la implantación de sistemas inmóticos en un establecimiento hotelero?</p>
+            <div class="options">
+                <label><input type="radio" name="p89" value="a"> a) Eliminación total del personal de recepción y mantenimiento.</label>
+                <label><input type="radio" name="p89" value="b"> b) Un ahorro energético en el consumo del edificio de hasta un 40%.</label>
+                <label><input type="radio" name="p89" value="c"> c) El incremento automático de las tarifas de la habitación ficticia.</label>
+                <label><input type="radio" name="p89" value="d"> d) La exoneración de enviar datos al Instituto Nacional de Estadística.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El control automatizado de climatización, luces y suministros mediante inmótica genera ahorros energéticos de hasta el 40%.</div>
+        </div>
+
+        <div class="question" data-answer="c" id="q90">
+            <p>90. ¿Cuál de las siguientes instalaciones pertenece al ámbito del control inmótico en ZONAS COMUNES?</p>
+            <div class="options">
+                <label><input type="radio" name="p90" value="a"> a) Llave magnética de la puerta de la habitación.</label>
+                <label><input type="radio" name="p90" value="b"> b) Control de presencia dentro del dormitorio.</label>
+                <label><input type="radio" name="p90" value="c"> c) Circuito cerrado de televisión (CCTV) y control de cuadros eléctricos.</label>
+                <label><input type="radio" name="p90" value="d"> d) Climatización individual del termostato del cliente.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Las cámaras de videovigilancia CCTV y los cuadros generales pertenecen al control inmótico de áreas comunes.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q91">
+            <p>91. ¿Cuál de las siguientes aplicaciones pertenece al ámbito del control inmótico dentro de las HABITACIONES?</p>
+            <div class="options">
+                <label><input type="radio" name="p91" value="a"> a) Control del sistema de ventilación y climatización global del edificio.</label>
+                <label><input type="radio" name="p91" value="b"> b) Control de acceso con llave magnética y control de presencia/luces de la estancia.</label>
+                <label><input type="radio" name="p91" value="c"> c) Cámaras videovigilancia CCTV de los pasillos principales.</label>
+                <label><input type="radio" name="p91" value="d"> d) Medición del consumo eléctrico global de la cocina central.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> La cerradura magnética, el tarjetero de presencia y el termostato de la habitación son elementos de la inmótica de habitación.</div>
+        </div>
+
+        <!-- BLOQUE 6 -->
+        <div class="question" data-answer="a" id="q92">
+            <p>92. Antes de contratar e implantar un programa de gestión hotelera (PMS), la dirección del hotel debe analizar principalmente:</p>
+            <div class="options">
+                <label><input type="radio" name="p92" value="a"> a) El uso real que se le dará, las necesidades específicas del hotel y la formación del personal.</label>
+                <label><input type="radio" name="p92" value="b"> b) Las opiniones expresadas en las hojas de reclamaciones del año anterior.</label>
+                <label><input type="radio" name="p92" value="c"> c) El tipo de cambio de divisa fijado por el Banco de España.</label>
+                <label><input type="radio" name="p92" value="d"> d) El número de cámaras CCTV instaladas en la consigna.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Para elegir un software adecuado se debe ponderar la utilidad real, las necesidades del tamaño del hotel y capacitar al personal.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q93">
+            <p>93. ¿Cómo se denomina al área de recepción de cara al público donde se atiende directamente al cliente (mostrador)?</p>
+            <div class="options">
+                <label><input type="radio" name="p93" value="a"> a) Back-office.</label>
+                <label><input type="radio" name="p93" value="b"> b) Front-office.</label>
+                <label><input type="radio" name="p93" value="c"> c) Rooming area.</label>
+                <label><input type="radio" name="p93" value="d"> d) Central de reservas externa.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El Front-office engloba las zonas y tareas de atención directa y cara al público en el mostrador.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q94">
+            <p>94. ¿Cómo se denomina al área administrativa e interna del hotel donde se realizan tareas contables y de gestión sin contacto directo con el cliente?</p>
+            <div class="options">
+                <label><input type="radio" name="p94" value="a"> a) Front-office.</label>
+                <label><input type="radio" name="p94" value="b"> b) Back-office.</label>
+                <label><input type="radio" name="p94" value="c"> c) Puntuación INE.</label>
+                <label><input type="radio" name="p94" value="d"> d) Zona de auto check-in.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El Back-office comprende las oficinas internas donde se realiza la gestión administrativa, de crédito y contabilidad.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q95">
+            <p>95. ¿Cuál de las siguientes tareas u operaciones del software hotelero es propia del FRONT-OFFICE?</p>
+            <div class="options">
+                <label><input type="radio" name="p95" value="a"> a) Modificación de facturas de fechas anteriores.</label>
+                <label><input type="radio" name="p95" value="b"> b) Realizar el check-in del cliente y asignación de habitaciones.</label>
+                <label><input type="radio" name="p95" value="c"> c) Gestión de comisiones a agencias de viajes.</label>
+                <label><input type="radio" name="p95" value="d"> d) Parametrización de los códigos de habitaciones y tarifas.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El check-in y la asignación de habitaciones son tareas operativas puras de mostrador (Front-office).</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q96">
+            <p>96. ¿Cuál de las siguientes tareas u operaciones del software hotelero es propia del FRONT-OFFICE?</p>
+            <div class="options">
+                <label><input type="radio" name="p96" value="a"> a) Control de apuntes contables generales.</label>
+                <label><input type="radio" name="p96" value="b"> b) Cargar servicios consumidos por el cliente y cobrar la factura al checkout.</label>
+                <label><input type="radio" name="p96" value="c"> c) Elaboración de la producción anual consolidada.</label>
+                <label><input type="radio" name="p96" value="d"> d) Notificación del fichero a la Agencia de Protección de Datos.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> Imputar cargos directos e imprimir y cobrar la factura al cliente al salir son labores de Front-office.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q97">
+            <p>97. ¿Cuál de las siguientes aplicaciones del software hotelero corresponde al trabajo de BACK-OFFICE?</p>
+            <div class="options">
+                <label><input type="radio" name="p97" value="a"> a) Apertura y cierre de líneas telefónicas al hacer check-in.</label>
+                <label><input type="radio" name="p97" value="b"> b) Facturación a crédito, control de facturas emitidas e histórico de facturas.</label>
+                <label><input type="radio" name="p97" value="c"> c) Entrega de llaves magnéticas y bienvenida al cliente.</label>
+                <label><input type="radio" name="p97" value="d"> d) Consulta del rack visual para asignación inmediata.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> La gestión de créditos, auditoría de facturas emitidas e históricos son labores de administración interna (Back-office).</div>
+        </div>
+
+        <div class="question" data-answer="a" id="q98">
+            <p>98. ¿Cuál de las siguientes aplicaciones del software hotelero corresponde al trabajo de BACK-OFFICE?</p>
+            <div class="options">
+                <label><input type="radio" name="p98" value="a"> a) Modificación de facturas de fechas anteriores y parametrización de habitaciones.</label>
+                <label><input type="radio" name="p98" value="b"> b) Lectura de DNI mediante escáner en el mostrador.</label>
+                <label><input type="radio" name="p98" value="c"> c) Cambio de estado de habitación de ocupada a salida en directo.</label>
+                <label><input type="radio" name="p98" value="d"> d) Información sobre horarios de servicios y taxis al huésped.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> La modificación de facturas cerradas de días anteriores y la parametrización de códigos se ejecutan desde el Back-office.</div>
+        </div>
+
+        <div class="question" data-answer="a" id="q99">
+            <p>99. El histórico de clientes integrado en el PMS permite:</p>
+            <div class="options">
+                <label><input type="radio" name="p99" value="a"> a) Guardar los datos de estancias previas, gustos y preferencias para ofrecer un servicio personalizado en futuras visitas.</label>
+                <label><input type="radio" name="p99" value="b"> b) Borrar automáticamente los datos personales cumpliendo el cierre nocturno.</label>
+                <label><input type="radio" name="p99" value="c"> c) Cobrar recargos sin autorización en la tarjeta de crédito.</label>
+                <label><input type="radio" name="p99" value="d"> d) Evitar tener que cumplimentar la ficha de policía en clientes VIP.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> El histórico conserva los antecedentes y preferencias del cliente para personalizar sus futuras estancias.</div>
+        </div>
+
+        <div class="question" data-answer="b" id="q100">
+            <p>100. En el proceso global de gestión de la información hotelera, la información obtenida a través de reservas y clientes sirve principalmente para:</p>
+            <div class="options">
+                <label><input type="radio" name="p100" value="a"> a) Sancionar a los empleados que no utilicen el TPV.</label>
+                <label><input type="radio" name="p100" value="b"> b) Organizar el trabajo diario de los departamentos y facilitar la toma de decisiones a la Dirección.</label>
+                <label><input type="radio" name="p100" value="c"> c) Evitar la compra de paquetes ofimáticos como Office.</label>
+                <label><input type="radio" name="p100" value="d"> d) Sustituir el uso del planning y del rack de habitaciones.</label>
+            </div>
+            <div class="justificacion"><strong>Solución:</strong> La recopilación de información optimiza la operativa diaria de los departamentos y sirve de base a la Dirección para la toma de decisiones.</div>
+        </div>
+
+        <div class="btn-container">
+            <button type="button" onclick="corregirExamen()">Corregir Examen</button>
+            <button type="button" class="btn-reset" onclick="reiniciarExamen()">Reiniciar Test</button>
+        </div>
+    </form>
+
+    <div id="resultado">
+        <h3>Resultado del Simulacro</h3>
+        <p id="textoNota" style="font-size: 20px; font-weight: bold;"></p>
+        <p id="tiempoInvertido" style="font-size: 16px; margin: 5px 0; color: #00796b;"></p>
+        <div class="stats-grid">
+            <div class="stat-item stat-aciertos">Aciertos<span id="numAciertos">0</span></div>
+            <div class="stat-item stat-fallos">Fallos<span id="numFallos">0</span></div>
+            <div class="stat-item stat-blanco">Sin responder<span id="numBlanco">0</span></div>
+        </div>
+    </div>
+</div>
+
+<script>
+    let segundosTotales = 0;
+    let intervaloCronometro = setInterval(actualizarCronometro, 1000);
+    let examenTerminado = false;
+
+    function actualizarCronometro() {
+        if (!examenTerminado) {
+            segundosTotales++;
+            let minutos = Math.floor(segundosTotales / 60);
+            let segundos = segundosTotales % 60;
+            let minFormat = minutos < 10 ? '0' + minutos : minutos;
+            let segFormat = segundos < 10 ? '0' + segundos : segundos;
+            document.getElementById('cronometro').innerText = `⏱️ ${minFormat}:${segFormat}`;
+        }
+    }
+
+    function corregirExamen() {
+        if (examenTerminado) return;
+        examenTerminado = true;
+
+        const questions = document.querySelectorAll('.question');
+        let aciertos = 0;
+        let fallos = 0;
+        let sinResponder = 0;
+        let total = questions.length;
+
+        questions.forEach((q, index) => {
+            const correctAnswer = q.getAttribute('data-answer');
+            const selectedOption = q.querySelector(`input[name="p${index + 1}"]:checked`);
+            const justificacionDiv = q.querySelector('.justificacion');
+            
+            justificacionDiv.style.display = 'block';
+
+            if (selectedOption) {
+                if (selectedOption.value === correctAnswer) {
+                    aciertos++;
+                    q.classList.remove('incorrect');
+                    q.classList.add('correct');
+                } else {
+                    fallos++;
+                    q.classList.remove('correct');
+                    q.classList.add('incorrect');
+                }
+            } else {
+                sinResponder++;
+                q.classList.remove('correct');
+                q.classList.add('incorrect');
+            }
+        });
+
+        const notaFinal = ((aciertos / total) * 10).toFixed(2);
+        
+        let minutos = Math.floor(segundosTotales / 60);
+        let segundos = segundosTotales % 60;
+        let tiempoTexto = minutos > 0 ? `${minutos} minutos y ${segundos} segundos` : `${segundos} segundos`;
+
+        document.getElementById('textoNota').innerText = `Nota Final: ${notaFinal} / 10`;
+        document.getElementById('tiempoInvertido').innerText = `Tiempo empleado: ${tiempoTexto}`;
+        document.getElementById('numAciertos').innerText = aciertos;
+        document.getElementById('numFallos').innerText = fallos;
+        document.getElementById('numBlanco').innerText = sinResponder;
+        
+        const resultadoDiv = document.getElementById('resultado');
+        resultadoDiv.style.display = 'block';
+        resultadoDiv.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function reiniciarExamen() {
+        document.getElementById('quizForm').reset();
+        
+        const questions = document.querySelectorAll('.question');
+        questions.forEach(q => {
+            q.classList.remove('correct', 'incorrect');
+            const justificacionDiv = q.querySelector('.justificacion');
+            justificacionDiv.style.display = 'none';
+        });
+
+        document.getElementById('resultado').style.display = 'none';
+
+        segundosTotales = 0;
+        examenTerminado = false;
+        document.getElementById('cronometro').innerText = `⏱️ 00:00`;
+
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+</script>
+
+</body>
+</html>
